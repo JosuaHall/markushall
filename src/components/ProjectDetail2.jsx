@@ -25,6 +25,9 @@ function ProjectDetail2() {
               veröffentlichen.
               {/* Youtube video embedded */}
               <YoutubeEmbed embedId="KtALB0slHuw?si=16wLLPoT3jC9KUnP" />
+              <br></br>
+              {/* Youtube video embedded */}
+              <YoutubeEmbed embedId="s3ze_CAUkZI?si=3KlQLtRTtSGTHOQKKtALB0slHuw?si=16wLLPoT3jC9KUnP" />
             </div>
           </div>
         </div>
