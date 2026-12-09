@@ -43,6 +43,8 @@ function News() {
                   <strong>Musik zum Gottesdienst</strong>
                   <br />-<br />
                   Termine
+                  <br />-<br />
+                  Neu: "Singkreis der Verbundkirche"
                 </div>
 
                 <Link to="/project/detail3">Read more</Link>
