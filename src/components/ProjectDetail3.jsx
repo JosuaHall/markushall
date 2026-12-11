@@ -32,7 +32,7 @@ function ProjectDetail3() {
             </p>
           </div>
           <div className="bands-card-layout mt-2 p-1">
-            <h1>25.03.2027</h1>
+            <h1>25.03.27</h1>
             <p>Gottesdienstbegleitung Christuskirche Mitteltal - 19.30Uhr</p>
           </div>
           <div className="bands-card-layout mt-2 p-1">
