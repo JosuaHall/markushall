@@ -11,10 +11,7 @@ function ProjectDetail3() {
       <div className="inner-wrapper">
         <div className="content py-2">
           <h1 className="mb-2 text-center">Musik zur Kirche - Termine</h1>
-          <div className="bands-card-layout mt-2 p-1">
-            <h1>22.11.2026</h1>
-            <p>Gottesdienstbegleitung Christuskirche Mitteltal - 10.00Uhr</p>
-          </div>
+
           <div className="bands-card-layout mt-2 p-1">
             <h1>6.12.26</h1>
             <p>CVJM-Band - Christuskirche Mitteltal - 10.00Uhr</p>
@@ -33,6 +30,10 @@ function ProjectDetail3() {
               Gottesdienstbegleitung mit Singkreis* - Kirche Obertal - 10.00Uhr
               (*Singkreis = siehe unten)
             </p>
+          </div>
+          <div className="bands-card-layout mt-2 p-1">
+            <h1>25.03.2027</h1>
+            <p>Gottesdienstbegleitung Christuskirche Mitteltal - 19.30Uhr</p>
           </div>
           <div className="bands-card-layout mt-2 p-1">
             <h1>11.4.27</h1>
