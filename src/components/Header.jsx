@@ -9,8 +9,8 @@ function Header() {
       <div className="content">
         <div className="header-area">
           <div className="header-markus-hall">
-            <h1>Markus Hall</h1>
-            <p>my music</p>
+            <h1>Stille Nacht</h1>
+            <p>heilige Nacht</p>
           </div>
           <div className="drums-img">
             <iframe
