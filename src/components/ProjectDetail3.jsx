@@ -13,10 +13,6 @@ function ProjectDetail3() {
           <h1 className="mb-2 text-center">Musik zur Kirche - Termine</h1>
 
           <div className="bands-card-layout mt-2 p-1">
-            <h1>6.12.26</h1>
-            <p>CVJM-Band - Christuskirche Mitteltal - 10.00Uhr</p>
-          </div>
-          <div className="bands-card-layout mt-2 p-1">
             <h1>10.1.2027</h1>
             <p>Gottesdienstbegleitung Christuskirche Mitteltal - 10.00Uhr</p>
           </div>
