@@ -1,7 +1,5 @@
 import React from "react";
-
-// The ID is the part after "v=" or "youtu.be/" in your video link
-const VIDEO_ID = "Hu74XvLq2e4";
+import drums from "../pictures/home/mh_drums_platzmeister22.jpg";
 
 function Header() {
   return (
@@ -9,25 +7,12 @@ function Header() {
       <div className="content">
         <div className="header-area">
           <div className="header-markus-hall">
-            <h1>Stille Nacht</h1>
-            <p>heilige Nacht</p>
+            <h1>Markus Hall</h1>
+            <p>my music</p>
           </div>
           <div className="drums-img">
-            <iframe
-              src={`https://www.youtube-nocookie.com/embed/${VIDEO_ID}`}
-              title="Markus Hall video"
-              style={{
-                width: "100%",
-                maxWidth: 360,
-                aspectRatio: "9 / 16",
-                border: 0,
-                display: "block",
-              }}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            />
-            <div className="shadow" style={{ pointerEvents: "none" }}></div>
+            <img src={drums} alt="" />
+            <div className="shadow"></div>
           </div>
         </div>
       </div>
