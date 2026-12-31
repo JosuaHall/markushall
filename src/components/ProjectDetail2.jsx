@@ -29,7 +29,8 @@ function ProjectDetail2() {
           <div className="bands-card-layout mt-2 p-1">
             <h1>28.2.27</h1>
             <p>Kirche Obertal - 10.00Uhr</p>
-            <br></br>die Lieder stehen noch nicht fest!
+            <br></br>Probe/Einsingen ist am 27.2. um 16.00Uhr in der Kirche in
+            Obertal. Die Lieder stehen noch nicht fest!
           </div>
         </div>
         <div className="bands-card-layout mt-2 p-1">
