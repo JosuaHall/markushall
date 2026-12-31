@@ -36,7 +36,6 @@ function ProjectDetail2() {
         <div className="bands-card-layout mt-2 p-1">
           <h1>25.03.27</h1>
           <p>Christuskirche Mitteltal - 19.30Uhr</p>
-          <br></br>die Lieder stehen noch nicht fest!
         </div>
       </div>
     </div>
