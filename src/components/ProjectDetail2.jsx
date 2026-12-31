@@ -1,6 +1,6 @@
 import React from "react";
 import pic38_mukis_markus2 from "../pictures/Gallery/pic151_mh_mukis.jpg";
-
+import pic_singkreis1 from "../pictures/home/Singkreis_Symbol.JPG";
 import YoutubeEmbed from "./YoutubeEmbed";
 
 function ProjectDetail2() {
@@ -8,28 +8,34 @@ function ProjectDetail2() {
     <div className="outer-wrapper">
       <div className="inner-wrapper">
         <div className="content py-2">
-          <h1 className="mb-2 text-center">20 Jahre Mukis</h1>
-
-          <div className="bands-card-layout mt-2 p-1">
+          <h1 className="mb-2 text-center">Singkreis VK-Mitteltal/Obertal</h1>
+          <div className="text-left">
+            Am 28.2.2027 startet der Singkreis der Verbundkirche Mitteltal -
+            Obertal.
+            <br></br>
+            Jeder der Freude am Singen hat ist herzlich eingeladen. Mit
+            folgendem Code kann jeder der Community unverbindlich beitreten,
+            dort informieren wir, wie auch hier auf dieser Seite, über Termine
+            und Lieder. Verlassen der Community ist natürlich jederzeit möglich.
+            Der Singkreis wird den Gottesdienst in einfacher Form begleiten, die
+            Lieder werden einmal kurz vorher vor jedem teilnehmenden
+            Gottesdienst geprobt, es ist kein an- oder abmelden erforderlich,
+            einfach kommen und mitsingen.
             <div className="">
-              <img
-                src={pic38_mukis_markus2}
-                className="project-card-image"
-                alt=""
-              />
-            </div>
-            <div className="text-left">
-              Vor 20 Jahren habe ich den Kinderchor "Mukis" gegründet und mit
-              den Kids mehrere Musicals veranstaltet. Zu diesem Anlass werde ich
-              in den kommenden Wochen einige Ausschnitte dieser Musicals
-              veröffentlichen.
-              {/* Youtube video embedded */}
-              <YoutubeEmbed embedId="KtALB0slHuw?si=16wLLPoT3jC9KUnP" />
-              <br></br>
-              {/* Youtube video embedded */}
-              <YoutubeEmbed embedId="s3ze_CAUkZI?si=3KlQLtRTtSGTHOQKKtALB0slHuw?si=16wLLPoT3jC9KUnP" />
+              <img src={pic_singkreis1} className="project-card-image" alt="" />
             </div>
           </div>
+          <h1 className="mb-2 text-center">erste Termine</h1>
+          <div className="bands-card-layout mt-2 p-1">
+            <h1>28.2.27</h1>
+            <p>Kirche Obertal - 10.00Uhr</p>
+            <br></br>die Lieder stehen noch nicht fest!
+          </div>
+        </div>
+        <div className="bands-card-layout mt-2 p-1">
+          <h1>25.03.27</h1>
+          <p>Christuskirche Mitteltal - 19.30Uhr</p>
+          <br></br>die Lieder stehen noch nicht fest!
         </div>
       </div>
     </div>

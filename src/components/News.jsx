@@ -31,9 +31,9 @@ function News() {
               </div>
               <div className="projects-card">
                 <div>
-                  <strong>20 Jahre Mukis</strong>
+                  <strong>Singkreis VK-Mitteltal/Obertal</strong>
                   <br />-<br />
-                  Die Musicals
+                  Neues Projekt ab Februar 2027
                 </div>
 
                 <Link to="/project/detail2">Read more</Link>
@@ -43,8 +43,6 @@ function News() {
                   <strong>Musik zum Gottesdienst</strong>
                   <br />-<br />
                   Termine
-                  <br />-<br />
-                  Neu: "Singkreis der Verbundkirche"
                 </div>
 
                 <Link to="/project/detail3">Read more</Link>
